@@ -1,9 +1,9 @@
 Welcome to the ALMplatform wiki!
 
-Jenkins : https://alm.finaxys.com:18443
-Nexus : https://alm.finaxys.com:18081/nexus/
-Sonar : https://alm.finaxys.com:9000/
-XL deploy : https://alm.finaxys.com:14516
+* Jenkins : https://alm.finaxys.com:18443
+* Nexus : https://alm.finaxys.com:18081/nexus/
+* Sonar : https://alm.finaxys.com:9000/
+* XL deploy : https://alm.finaxys.com:14516
 
 LANCEMENT DE LA PLATE-FORME:
 
