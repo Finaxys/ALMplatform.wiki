@@ -8,4 +8,7 @@ XL deploy : https://alm.finaxys.com:14516
 LANCEMENT DE LA PLATE-FORME:
 
 ssh sur alm.finaxys.com
-`docker-compose -f  /home/almbox/ALMplatform/03-prepare-ALM-stack/03-prepare-ALM-stack.yml up -d`
+
+```
+docker-compose -f  /home/almbox/ALMplatform/03-prepare-ALM-stack/03-prepare-ALM-stack.yml up -d
+```
